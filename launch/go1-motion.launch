@@ -1,0 +1,6 @@
+<launch>
+
+    <node name="velocity_controller" pkg="medos-demo" type="velocity_controller.py" output="screen"/>
+    <!-- <node name="velocity_controller" pkg="medos-demo" type="velocity_controller.py" output="screen"/> -->
+
+</launch>
