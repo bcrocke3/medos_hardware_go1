@@ -15,8 +15,8 @@ class WaypointController:
         self.waypoints = deque()
 
         # Parameters
-        self.distance_tolerance = 0.25  # meters
-        self.angle_tolerance = 0.1     # radians
+        self.distance_tolerance = 0.15  # meters
+        self.angle_tolerance = 0.2     # radians
 
         self.max_linear_speed = 0.15     # m/s
         self.max_angular_speed = 0.75   # rad/s
